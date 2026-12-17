@@ -15,7 +15,7 @@ jobs:
           cache: pip
       - run: python -m pip install -r requirements.txt pyinstaller==6.22.3
       - run: python -m unittest discover -s tests -v
-      - run: pyinstaller --noconfirm --clean --windowed --name COMBAT130 --collect-all PySide6 main.py
+      - run: pyinstaller --noconfirm --clean --windowed --name COMBAT130 main.py
       - name: Install Inno Setup
         run: choco install innosetup --yes --no-progress
       - name: Build installer
