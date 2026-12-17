@@ -6,11 +6,15 @@ COMBAT130 is an independent, open-source Windows security project. Its first dev
 
 ## Current status
 
-Milestone 0.1 alpha: desktop scanning, CSV findings export, local scan history, operator-supplied SHA-256 signatures, basic explainable PE checks, and explicit quarantine/restore/delete operations are implemented. No signatures are bundled; users must load their own hash list. The heuristic rules are deliberately narrow and can produce false positives. There is no real-time protection, secure online updater, or Authenticode signing. See the full [alpha feature status](docs/STATUS.md) and [security limitations](docs/SECURITY.md).
+Milestone 0.1 alpha: desktop scanning, CSV findings export, local scan history, operator-supplied SHA-256 signatures, basic explainable PE checks, and explicit quarantine/restore/delete operations are implemented. No signatures are bundled; users must load their own hash list. The heuristic rules are deliberately narrow and can produce false positives. There is no real-time protection, secure online updater, or Authenticode signing. A Windows setup executable is available as an unsigned prerelease. See the full [alpha feature status](docs/STATUS.md) and [security limitations](docs/SECURITY.md).
 
-## Requirements and setup
+## Download and install (Windows)
 
-Python 3.11 or later. A packaged Windows installer is not available yet.
+Download `COMBAT130-Setup-x64.exe` from [GitHub Releases](https://github.com/yashrajds/combat130/releases), verify its SHA-256 against the adjacent checksum file, then run the installer. It installs for the current user without requiring Python. The alpha installer is unsigned and may display a Windows SmartScreen warning.
+
+## Requirements and setup (developers)
+
+Python 3.11 or later.
 
 ```powershell
 py -3.11 -m venv .venv
@@ -19,7 +23,7 @@ python -m unittest discover -s tests -v
 python -m combat130
 ```
 
-Source users can use the scanner CLI with `python -m combat130.cli PATH` or launch the desktop interface. This alpha still requires Python and dependencies; ordinary users should wait for a reviewed, signed installer.
+Developers can use the scanner CLI with `python -m combat130.cli PATH` or launch the desktop interface. Do not rely on this alpha for endpoint protection.
 
 To use operator-managed SHA-256 signatures in the CLI, create a UTF-8 file with one hash per line, optionally followed by a comma and label, then run `python -m combat130.cli --signatures signatures.txt PATH`. Treat all supplied signatures as untrusted input until verified.
 

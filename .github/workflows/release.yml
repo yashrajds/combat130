@@ -32,4 +32,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         shell: pwsh
-        run: gh release create $env:GITHUB_REF_NAME dist\COMBAT130-Setup-x64.exe dist\SHA256SUMS.txt --title "COMBAT130 $env:GITHUB_REF_NAME (unsigned alpha)" --notes-file docs\RELEASE_NOTES_ALPHA.md --prerelease --draft
+        run: gh release create $env:GITHUB_REF_NAME dist\COMBAT130-Setup-x64.exe dist\SHA256SUMS.txt --title "COMBAT130 $env:GITHUB_REF_NAME (unsigned alpha)" --notes-file docs\RELEASE_NOTES_ALPHA.md --prerelease

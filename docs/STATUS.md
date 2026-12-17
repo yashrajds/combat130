@@ -12,7 +12,7 @@
 | EICAR | Not bundled or automatically detected; use a harmless synthetic signature fixture for automated tests. EICAR validation requires an isolated Windows VM and a deliberately loaded matching hash signature |
 | Real-time or process monitoring | Not implemented |
 | Authenticated threat database or application updater | Not implemented; signatures must be loaded manually and trusted by the user |
-| Windows installer | Inno Setup recipe and unsigned-alpha CI workflow added; not yet built or installed on a clean VM |
+| Windows installer | Unsigned GUI setup built locally; installed, launched, and uninstalled on the development host; clean-VM validation remains |
 | Code signing | Not configured; any generated artifact is unsigned |
 | Windows 10 / Windows 11 validation | Not yet performed on clean versioned VMs |
 | Stable release readiness | Not met |
