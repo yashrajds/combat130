@@ -1,0 +1,1 @@
+"""Local scan history storage."""
