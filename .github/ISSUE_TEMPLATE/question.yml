@@ -1,0 +1,9 @@
+name: Question
+description: Ask a usage or development question.
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true

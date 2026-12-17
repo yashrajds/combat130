@@ -1,0 +1,1 @@
+"""User-confirmed quarantine operations."""

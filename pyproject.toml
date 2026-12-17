@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "combat130"
+version = "0.1.0a1"
+description = "Early alpha local file scanner for Windows"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = ["PySide6-Essentials==6.12.1"]
+classifiers = ["Development Status :: 3 - Alpha", "Operating System :: Microsoft :: Windows", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+combat130 = "combat130.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["combat130*"]
